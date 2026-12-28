@@ -1,0 +1,2 @@
+Copy NotoNaskhArabic-Regular.ttf and DejaVuSans.ttf into this folder.
+(The GitHub Actions workflow downloads both open-licensed fonts automatically.)

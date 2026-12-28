@@ -1,0 +1,10 @@
+NOTE: boot.dol must be compiled with devkitPPC (PowerPC Nintendo Wii compiler).
+Fastest method (NO local install):
+1. Push the contents of wii-arabic-homebrew/ to a free GitHub repo.
+2. Open the Actions tab -> "Build Wii Homebrew (boot.dol)" -> Run workflow.
+3. Download the "wii-arabic-kit-sd-ready" artifact ZIP.
+4. Copy its apps/wii_arabic_kit/ folder directly to your Wii SD card!
+
+Local method:
+- Windows: install devkitPro, then double-click build_wii.bat
+- macOS / Linux: install devkitPro, then run ./build_wii.sh

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+  <name>Wii Arabic Kit</name>
+  <coder>Homebrew Community</coder>
+  <version>1.0.0</version>
+  <release_date>20261228000000</release_date>
+  <short_description>Arabic Shaping, BiDi RTL &amp; Dual-Font Engine</short_description>
+  <long_description>Enables connected Arabic text shaping (Presentation Forms-B and Lam-Alef ligatures), Tashkeel-safe Right-to-Left (RTL) BiDi rendering, and strict Arabic-only dual-font script routing on Nintendo Wii homebrew. Non-Arabic text (including English, numbers, and symbols) stays untouched in its original font and left-to-right direction. Includes read-only BRFNT font inspection and SD card UTF-8 testing without modifying NAND.</long_description>
+  <ahb_access/>
+</app>
